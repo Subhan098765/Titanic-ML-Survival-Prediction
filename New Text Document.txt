@@ -1,0 +1,24 @@
+This repository contains my hands-on implementations of various Machine Learning algorithms as part of my continuous learning in the field of AI and Data Science.
+
+Algorithms Covered(Supervised Learning):
+Linear Regression
+Logistic Regression
+Decision Tree
+Naive Bayes
+K-Nearest Neighbors (KNN)
+Gradient Boosting
+
+Technologies Used:
+Python
+NumPy
+Pandas
+Matplotlib
+Seaborn
+Scikit-Learn
+Jupyter Notebook
+
+Features:
+Data preprocessing
+Exploratory Data Analysis (EDA)
+Model training & testing
+Accuracy evaluation
